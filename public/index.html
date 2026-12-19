@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#212121">
+  <title>Brain · Review</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/network.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#review" aria-label="Brain home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Brain</span>
+      </a>
+      <nav class="navigation" aria-label="Memory workspace">
+        <a href="#review" data-view="review"><span class="nav-icon nav-review" aria-hidden="true"></span>Review</a>
+        <a href="#library" data-view="library"><span class="nav-icon nav-library" aria-hidden="true"></span>Library</a>
+        <a href="#readings" data-view="readings"><span class="nav-icon nav-readings" aria-hidden="true"></span>Readings</a>
+        <a href="#insights" data-view="insights"><span class="nav-icon nav-insights" aria-hidden="true"></span>Insights</a>
+        <a href="#network" data-view="network"><span class="nav-icon nav-network" aria-hidden="true"></span>Network</a>
+      </nav>
+      <div class="sidebar-footer"><span class="local-dot" aria-hidden="true"></span> On this device</div>
+    </aside>
+    <main id="main" tabindex="-1">
+      <div id="notice" class="notice" role="status" hidden></div>
+      <div id="workspace"><div class="loading">Opening Brain…</div></div>
+    </main>
+  </div>
+  <noscript><p class="noscript">Enable JavaScript to use the local review app.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "name": "brain-memory",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "ts-fsrs": "6.0.1"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "start": "node --disable-warning=ExperimentalWarning server.mjs",
+    "check": "node lib/check-content.mjs",
+    "test": "node --disable-warning=ExperimentalWarning --test"
+  }
+}
